@@ -1,0 +1,46 @@
+.header {
+    height: fit-content;
+}
+
+
+
+
+@media screen and (min-width: 600px) {
+     .logo-img {
+        height: 80px;
+        width: 150px;
+    }
+}
+
+@media screen and (max-width: 599px) and (min-width: 350px) {
+     .logo-img {
+        height:70px;
+        width: 100px;
+    }
+    .avatar {
+        height: 30px !important;
+        width: 30px !important;
+    }
+}
+
+
+@media screen and (max-width: 349px) and (min-width: 0px) {
+     .logo-img {
+        height:60px;
+        width: 110px;
+    }
+    .avatar {
+        height: 30px !important;
+        width: 30px !important;
+    }
+}
+
+@media screen and (max-width:600px){
+div.css-3dzjca-MuiPaper-root-MuiPopover-paper-MuiMenu-paper {
+ 
+    touch-action: pan-x;
+    touch-action: pan-y !important;
+
+}
+
+}

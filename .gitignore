@@ -1,0 +1,10 @@
+# Node
+node_modules/
+
+# Env files
+.env
+.env*
+
+# Firebase service account (example files remains in repo like *.example.json)
+api/config/*.json
+!api/config/*.example.json

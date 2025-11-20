@@ -1,0 +1,183 @@
+.second-cal-wrapper {
+    display: flex;
+    flex-direction: row;
+    min-width: 220px;
+    max-width: 440px;
+    padding: 0px 20px 10px 20px;
+    background-color: white;
+}
+
+
+.second-calendar  {
+    height: 350px !important; 
+    width: 440px;
+    padding: 0px;
+    overflow-x: auto;
+    overflow-y: hidden;
+   /* border: 2px solid black; */
+    border-radius: 5px;
+    background-color: white;
+}
+
+.second-calendar .rbc-button-link {
+    position: relative;
+    z-index: -100;
+    color: rgb(128, 128, 128);
+}
+
+/*dayPropGetter returns a classname responsible for grey out past dates and dates in 90 days 
+on month view */
+.second-calendar .rbc-month-view .disabled-date-on-month {
+    background-color:rgb(244, 244, 244);
+
+}
+
+/* SlotPropGetter - past time slots grey out on today view on time calendat */
+.second-calendar .disabled-time {
+    background-color:rgb(244, 244, 244);
+}
+
+/* Time view - dont display a line between whole hours 
+.second-calendar .rbc-time-view .rbc-day-slot .rbc-time-slot {
+    visibility: hidden;
+} */
+
+/* Line separating past slots from future slots on today view on time calendar */
+.second-calendar .rbc-current-time-indicator {
+    height: 2px;
+    background-color: black;
+}
+
+/* Time view - today slots which are in the future */
+.second-calendar .rbc-today {
+    background-color: #ffe9ed;
+  
+}
+
+
+/* Background color of event cell on month view - dayPropGetter */
+.second-calendar .coloured-events {
+    background-color: aquamarine;
+}
+
+.second-calendar .rbc-month-row {
+    cursor:pointer;
+}
+
+
+
+/* Dont display "today" button*/
+.second-calendar .rbc-toolbar > .rbc-btn-group:first-child > button:first-child {
+    display: none;
+} 
+/* Dont display "Month" button on month view */
+.second-calendar .rbc-btn-group .rbc-active {
+    display: none;
+}
+
+/* Dont display "day" button on toolbar */
+.second-calendar .rbc-toolbar > .rbc-btn-group:last-child > button:last-child {
+   display: none;
+} 
+
+/* Previous arrow button */
+.second-calendar .rbc-toolbar > .rbc-btn-group:first-child > button:nth-child(2) {
+    border-radius: 4px;
+    margin-right: 10px;
+    border: 2px solid black;
+} 
+
+/* Next arrow button  */
+.second-calendar .rbc-toolbar > .rbc-btn-group:first-child > button:last-child {
+    border: 2px solid black;
+    border-radius: 4px !important;
+}
+
+/* "Back" button on time view */
+.second-calendar .rbc-btn-group > button:first-child:not(:last-child) {
+    border-radius: 4px !important;
+    border: 2px solid black;
+}
+
+
+/* Hover over toolbar buttons */
+.second-calendar .rbc-toolbar button:hover {
+    background-color: pink !important;
+}
+
+/* Toolbar buttons when active */
+.second-calendar .rbc-toolbar button:active {
+    background-color: pink !important;
+    box-shadow: none !important;
+    border-color: black !important;
+}
+
+/* Content of toolbar buttons */
+.second-calendar .rbc-btn-group button {
+    font-weight: 600;
+    margin-left: 5px;
+}
+
+
+
+.second-calendar .rbc-month-view .rbc-selected-cell {
+    background-color: transparent;
+}
+
+/* dont display the third row, where is second event dot */
+.second-calendar .rbc-month-view .rbc-row:nth-child(n+3) {
+    display: none;
+}
+
+.second-calendar .rbc-month-view .rbc-row-segment {
+    display: flex;
+    justify-content: center;
+}
+
+.second-calendar .rbc-month-view .rbc-event {
+    padding: 3px 3px;
+    width: 3px;
+    background-color: #ff63a9;
+    z-index: -3;
+}
+
+/* Hide a grey background on time header on day view */
+.second-calendar .rbc-time-header-content {
+    display: none !important;
+}
+
+.second-calendar .rbc-time-view .rbc-time-header.rbc-overflowing {
+    border: none;
+}
+
+
+.second-calendar .rbc-show-more {
+    
+    color: #ff63a9;
+}
+
+.second-calendar .rbc-time-view .rbc-event.rbc-selected {
+    background-color: #ff89bd;
+}
+
+.second-calendar .rbc-time-view .rbc-event:focus {
+    outline: none;
+}
+
+.second-calendar .rbc-time-view .rbc-day-slot .rbc-event {
+    border: none;
+    background-color: #ff89bd;
+}
+
+.second-calendar .rbc-off-range-bg {
+    background-color: rgb(244, 244, 244);
+}
+
+.second-calendar .del-ev{
+    margin: 0px;
+}
+
+.second-calendar .del-ev:hover {
+    background-color: #ff63a9;
+    padding: 5px;
+}
